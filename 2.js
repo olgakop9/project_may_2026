@@ -9,3 +9,4 @@ newChapter2.textContent = 'Глава 8: За пределами ES6';
 
 // Вставляем перед приложением A (индекс 9)
 sixthBookList2.insertBefore(newChapter2, sixthBookList2.children[9]);
+// новые изменения
